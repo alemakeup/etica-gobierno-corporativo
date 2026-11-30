@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ética y Gobierno Corporativo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: hero suave con manchas de color, barra de pestañas tipo píldora fija, tarjetas redondeadas por fase */
+:root{
+  --bg:246 251 249; --surface:255 255 255; --ink:15 39 36; --muted:84 112 107; --line:220 234 229;
+  --brand:13 148 136; --brand-soft:204 251 241;
+  --p1:14 165 233; --p2:16 185 129; --p3:245 158 11; --p4:244 63 94;
+  --pos:22 163 74; --neg:220 38 38;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:10 22 21; --surface:18 34 32; --ink:226 240 236; --muted:150 178 171; --line:38 60 56;
+  --brand:45 212 191; --brand-soft:19 60 55;
+  --p1:56 189 248; --p2:52 211 153; --p3:251 191 36; --p4:251 113 133;
+  --pos:74 222 128; --neg:248 113 113; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:10 22 21; --surface:18 34 32; --ink:226 240 236; --muted:150 178 171; --line:38 60 56;
+  --brand:45 212 191; --brand-soft:19 60 55;
+  --p1:56 189 248; --p2:52 211 153; --p3:251 191 36; --p4:251 113 133;
+  --pos:74 222 128; --neg:248 113 113; color-scheme:dark}
+body{background:rgb(var(--bg));color:rgb(var(--ink))}
+[hidden]{display:none!important}
+@media (min-width:960px){.cards3{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+</style>
+<style>/* Tailwind CSS 3.4.17 compilado */
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Plus Jakarta Sans,Segoe UI,system-ui,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}html{scroll-behavior:smooth}body{font-family:Plus Jakarta Sans,Segoe UI,system-ui,sans-serif;line-height:1.625;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}h1,h2,h3,h4{font-family:Sora,Segoe UI,system-ui,sans-serif;letter-spacing:-.025em;text-wrap:balance}a:focus-visible,button:focus-visible{border-radius:.75rem;outline:2px solid transparent;outline-offset:2px;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000);--tw-ring-color:rgb(var(--brand)/0.4)}.gutter{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.tab{flex-shrink:0;white-space:nowrap;border-radius:9999px;padding:.5rem 1rem;font-size:.875rem;line-height:1.25rem;font-weight:600;--tw-text-opacity:1;color:rgb(var(--muted)/var(--tw-text-opacity,1));transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.tab:hover{background-color:rgb(var(--ink)/.05);--tw-text-opacity:1;color:rgb(var(--ink)/var(--tw-text-opacity,1))}.tab[aria-current=page]{--tw-bg-opacity:1;--tw-text-opacity:1;--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:rgb(var(--brand)/0.3);--tw-shadow:var(--tw-shadow-colored)}.tab[aria-current=page],.tab[aria-current=page]:hover{background-color:rgb(var(--brand)/var(--tw-bg-opacity,1));color:rgb(255 255 255/var(--tw-text-opacity,1))}.tab[aria-current=page]:hover{--tw-bg-opacity:1;--tw-text-opacity:1}.chipnav{border-radius:9999px;border-width:1px;--tw-border-opacity:1;border-color:rgb(var(--line)/var(--tw-border-opacity,1));--tw-bg-opacity:1;background-color:rgb(var(--surface)/var(--tw-bg-opacity,1));padding:.375rem .875rem;font-size:.875rem;line-height:1.25rem;font-weight:500;--tw-text-opacity:1;color:rgb(var(--muted)/var(--tw-text-opacity,1));transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.chipnav:hover{--tw-border-opacity:1;border-color:rgb(var(--brand)/var(--tw-border-opacity,1));--tw-text-opacity:1;color:rgb(var(--brand)/var(--tw-text-opacity,1))}.card{border-radius:1.5rem;border-width:1px;--tw-border-opacity:1;border-color:rgb(var(--line)/var(--tw-border-opacity,1));--tw-bg-opacity:1;background-color:rgb(var(--surface)/var(--tw-bg-opacity,1));padding:1.25rem;--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:rgb(var(--ink)/0.05);--tw-shadow:var(--tw-shadow-colored)}@media (min-width:640px){.card{padding:1.75rem}}.badge{display:inline-flex;align-items:center;gap:.375rem;border-radius:9999px;padding:.25rem .75rem;font-size:.75rem;line-height:1rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}.prose-t{max-width:68ch}.prose-t>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.prose-t{font-size:1.02rem}.prose-t h5{padding-top:.5rem;font-family:Sora,Segoe UI,system-ui,sans-serif;font-size:1rem;line-height:1.5rem;font-weight:600;--tw-text-opacity:1;color:rgb(var(--brand)/var(--tw-text-opacity,1))}.shot{position:relative;display:block;width:100%;cursor:zoom-in;overflow:hidden;border-radius:1rem;border-width:1px;--tw-border-opacity:1;border-color:rgb(var(--line)/var(--tw-border-opacity,1));--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.shot img{height:auto;width:100%;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.5s}.group:hover .shot img{--tw-scale-x:1.015;--tw-scale-y:1.015;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.shot .hint{position:absolute;right:.75rem;bottom:.75rem;border-radius:9999px;background-color:rgb(var(--ink)/.75);padding:.25rem .75rem;font-size:.75rem;line-height:1rem;font-weight:600;--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1));opacity:.9}.canva{display:inline-flex;width:-moz-max-content;width:max-content;max-width:100%;align-items:center;gap:.5rem;border-radius:9999px;--tw-bg-opacity:1;background-color:rgb(var(--brand-soft)/var(--tw-bg-opacity,1));padding:.5rem 1rem;font-size:.875rem;line-height:1.25rem;font-weight:600;--tw-text-opacity:1;color:rgb(var(--brand)/var(--tw-text-opacity,1));transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.canva:hover{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.term dt{font-weight:600;--tw-text-opacity:1;color:rgb(var(--ink)/var(--tw-text-opacity,1))}.term dd{margin-bottom:.75rem;color:rgb(var(--ink)/.85)}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.-left-24{left:-6rem}.-top-3{top:-.75rem}.-top-32{top:-8rem}.bottom-3{bottom:.75rem}.bottom-\[-8rem\]{bottom:-8rem}.left-1\/3{left:33.333333%}.left-6{left:1.5rem}.right-3{right:.75rem}.right-\[-6rem\]{right:-6rem}.top-10{top:2.5rem}.-z-10{z-index:-10}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-auto{margin-top:auto}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-2{height:.5rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-96{height:24rem}.h-\[28rem\]{height:28rem}.h-auto{height:auto}.max-h-\[85vh\]{max-height:85vh}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-2{width:.5rem}.w-4{width:1rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-96{width:24rem}.w-\[28rem\]{width:28rem}.w-full{width:100%}.w-max{width:-moz-max-content;width:max-content}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-5xl{max-width:64rem}.max-w-\[68ch\]{max-width:68ch}.max-w-full{max-width:100%}.max-w-sm{max-width:24rem}.shrink-0{flex-shrink:0}.cursor-zoom-in{cursor:zoom-in}.scroll-mt-24{scroll-margin-top:6rem}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.place-items-center{place-items:center}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.space-y-7>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.75rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-t{border-top-width:1px}.border-line{--tw-border-opacity:1;border-color:rgb(var(--line)/var(--tw-border-opacity,1))}.border-neg{--tw-border-opacity:1;border-color:rgb(var(--neg)/var(--tw-border-opacity,1))}.border-neg\/15{border-color:rgb(var(--neg)/.15)}.border-p1{--tw-border-opacity:1;border-color:rgb(var(--p1)/var(--tw-border-opacity,1))}.border-p1\/15{border-color:rgb(var(--p1)/.15)}.border-p2{--tw-border-opacity:1;border-color:rgb(var(--p2)/var(--tw-border-opacity,1))}.border-p2\/15{border-color:rgb(var(--p2)/.15)}.border-p3{--tw-border-opacity:1;border-color:rgb(var(--p3)/var(--tw-border-opacity,1))}.border-p3\/15{border-color:rgb(var(--p3)/.15)}.border-p4{--tw-border-opacity:1;border-color:rgb(var(--p4)/var(--tw-border-opacity,1))}.border-p4\/15{border-color:rgb(var(--p4)/.15)}.border-pos{--tw-border-opacity:1;border-color:rgb(var(--pos)/var(--tw-border-opacity,1))}.border-pos\/15{border-color:rgb(var(--pos)/.15)}.bg-bg{--tw-bg-opacity:1;background-color:rgb(var(--bg)/var(--tw-bg-opacity,1))}.bg-black\/85{background-color:rgba(0,0,0,.85)}.bg-brand{--tw-bg-opacity:1;background-color:rgb(var(--brand)/var(--tw-bg-opacity,1))}.bg-brandsoft{--tw-bg-opacity:1;background-color:rgb(var(--brand-soft)/var(--tw-bg-opacity,1))}.bg-ink\/75{background-color:rgb(var(--ink)/.75)}.bg-neg{--tw-bg-opacity:1;background-color:rgb(var(--neg)/var(--tw-bg-opacity,1))}.bg-neg\/10{background-color:rgb(var(--neg)/.1)}.bg-neg\/15{background-color:rgb(var(--neg)/.15)}.bg-p1{--tw-bg-opacity:1;background-color:rgb(var(--p1)/var(--tw-bg-opacity,1))}.bg-p1\/15{background-color:rgb(var(--p1)/.15)}.bg-p1\/20{background-color:rgb(var(--p1)/.2)}.bg-p2{--tw-bg-opacity:1;background-color:rgb(var(--p2)/var(--tw-bg-opacity,1))}.bg-p2\/15{background-color:rgb(var(--p2)/.15)}.bg-p2\/20{background-color:rgb(var(--p2)/.2)}.bg-p3{--tw-bg-opacity:1;background-color:rgb(var(--p3)/var(--tw-bg-opacity,1))}.bg-p3\/10{background-color:rgb(var(--p3)/.1)}.bg-p3\/15{background-color:rgb(var(--p3)/.15)}.bg-p4{--tw-bg-opacity:1;background-color:rgb(var(--p4)/var(--tw-bg-opacity,1))}.bg-p4\/10{background-color:rgb(var(--p4)/.1)}.bg-p4\/15{background-color:rgb(var(--p4)/.15)}.bg-pos{--tw-bg-opacity:1;background-color:rgb(var(--pos)/var(--tw-bg-opacity,1))}.bg-pos\/10{background-color:rgb(var(--pos)/.1)}.bg-pos\/15{background-color:rgb(var(--pos)/.15)}.bg-surface{--tw-bg-opacity:1;background-color:rgb(var(--surface)/var(--tw-bg-opacity,1))}.bg-surface\/80{background-color:rgb(var(--surface)/.8)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/15{background-color:hsla(0,0%,100%,.15)}.object-contain{-o-object-fit:contain;object-fit:contain}.p-1\.5{padding:.375rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-6{padding-top:1.5rem}.pb-6,.py-6{padding-bottom:1.5rem}.pt-10{padding-top:2.5rem}.pt-2{padding-top:.5rem}.font-display{font-family:Sora,Segoe UI,system-ui,sans-serif}.font-sans{font-family:Plus Jakarta Sans,Segoe UI,system-ui,sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-6xl{font-size:3.75rem;line-height:1}.text-\[1\.02rem\]{font-size:1.02rem}.text-\[1\.05rem\]{font-size:1.05rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:.05em}.text-brand{--tw-text-opacity:1;color:rgb(var(--brand)/var(--tw-text-opacity,1))}.text-ink{--tw-text-opacity:1;color:rgb(var(--ink)/var(--tw-text-opacity,1))}.text-ink\/80{color:rgb(var(--ink)/.8)}.text-ink\/85{color:rgb(var(--ink)/.85)}.text-muted{--tw-text-opacity:1;color:rgb(var(--muted)/var(--tw-text-opacity,1))}.text-neg{--tw-text-opacity:1;color:rgb(var(--neg)/var(--tw-text-opacity,1))}.text-neg\/15{color:rgb(var(--neg)/.15)}.text-p1{--tw-text-opacity:1;color:rgb(var(--p1)/var(--tw-text-opacity,1))}.text-p1\/15{color:rgb(var(--p1)/.15)}.text-p2{--tw-text-opacity:1;color:rgb(var(--p2)/var(--tw-text-opacity,1))}.text-p2\/15{color:rgb(var(--p2)/.15)}.text-p3{--tw-text-opacity:1;color:rgb(var(--p3)/var(--tw-text-opacity,1))}.text-p3\/15{color:rgb(var(--p3)/.15)}.text-p4{--tw-text-opacity:1;color:rgb(var(--p4)/var(--tw-text-opacity,1))}.text-p4\/15{color:rgb(var(--p4)/.15)}.text-pos{--tw-text-opacity:1;color:rgb(var(--pos)/var(--tw-text-opacity,1))}.text-pos\/15{color:rgb(var(--pos)/.15)}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/80{color:hsla(0,0%,100%,.8)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-90{opacity:.9}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-md,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-brand\/30{--tw-shadow-color:rgb(var(--brand)/0.3);--tw-shadow:var(--tw-shadow-colored)}.shadow-ink\/5{--tw-shadow-color:rgb(var(--ink)/0.05);--tw-shadow:var(--tw-shadow-colored)}.outline-none{outline:2px solid transparent;outline-offset:2px}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-brand\/40{--tw-ring-color:rgb(var(--brand)/0.4)}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-500{transition-duration:.5s}.\[scrollbar-width\:none\]{scrollbar-width:none}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem}.hover\:-translate-y-0\.5:hover,.hover\:-translate-y-1:hover{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem}.hover\:border-brand:hover{--tw-border-opacity:1;border-color:rgb(var(--brand)/var(--tw-border-opacity,1))}.hover\:border-neg:hover{--tw-border-opacity:1;border-color:rgb(var(--neg)/var(--tw-border-opacity,1))}.hover\:border-neg\/15:hover{border-color:rgb(var(--neg)/.15)}.hover\:border-p1:hover{--tw-border-opacity:1;border-color:rgb(var(--p1)/var(--tw-border-opacity,1))}.hover\:border-p1\/15:hover{border-color:rgb(var(--p1)/.15)}.hover\:border-p2:hover{--tw-border-opacity:1;border-color:rgb(var(--p2)/var(--tw-border-opacity,1))}.hover\:border-p2\/15:hover{border-color:rgb(var(--p2)/.15)}.hover\:border-p3:hover{--tw-border-opacity:1;border-color:rgb(var(--p3)/var(--tw-border-opacity,1))}.hover\:border-p3\/15:hover{border-color:rgb(var(--p3)/.15)}.hover\:border-p4:hover{--tw-border-opacity:1;border-color:rgb(var(--p4)/var(--tw-border-opacity,1))}.hover\:border-p4\/15:hover{border-color:rgb(var(--p4)/.15)}.hover\:border-pos:hover{--tw-border-opacity:1;border-color:rgb(var(--pos)/var(--tw-border-opacity,1))}.hover\:border-pos\/15:hover{border-color:rgb(var(--pos)/.15)}.hover\:bg-brand:hover{--tw-bg-opacity:1;background-color:rgb(var(--brand)/var(--tw-bg-opacity,1))}.hover\:bg-ink\/5:hover{background-color:rgb(var(--ink)/.05)}.hover\:bg-neg:hover{--tw-bg-opacity:1;background-color:rgb(var(--neg)/var(--tw-bg-opacity,1))}.hover\:bg-neg\/15:hover{background-color:rgb(var(--neg)/.15)}.hover\:bg-p1:hover{--tw-bg-opacity:1;background-color:rgb(var(--p1)/var(--tw-bg-opacity,1))}.hover\:bg-p1\/15:hover{background-color:rgb(var(--p1)/.15)}.hover\:bg-p2:hover{--tw-bg-opacity:1;background-color:rgb(var(--p2)/var(--tw-bg-opacity,1))}.hover\:bg-p2\/15:hover{background-color:rgb(var(--p2)/.15)}.hover\:bg-p3:hover{--tw-bg-opacity:1;background-color:rgb(var(--p3)/var(--tw-bg-opacity,1))}.hover\:bg-p3\/15:hover{background-color:rgb(var(--p3)/.15)}.hover\:bg-p4:hover{--tw-bg-opacity:1;background-color:rgb(var(--p4)/var(--tw-bg-opacity,1))}.hover\:bg-p4\/15:hover{background-color:rgb(var(--p4)/.15)}.hover\:bg-pos:hover{--tw-bg-opacity:1;background-color:rgb(var(--pos)/var(--tw-bg-opacity,1))}.hover\:bg-pos\/15:hover{background-color:rgb(var(--pos)/.15)}.hover\:bg-white\/25:hover{background-color:hsla(0,0%,100%,.25)}.hover\:text-brand:hover{--tw-text-opacity:1;color:rgb(var(--brand)/var(--tw-text-opacity,1))}.hover\:text-ink:hover{--tw-text-opacity:1;color:rgb(var(--ink)/var(--tw-text-opacity,1))}.hover\:text-neg:hover{--tw-text-opacity:1;color:rgb(var(--neg)/var(--tw-text-opacity,1))}.hover\:text-neg\/15:hover{color:rgb(var(--neg)/.15)}.hover\:text-p1:hover{--tw-text-opacity:1;color:rgb(var(--p1)/var(--tw-text-opacity,1))}.hover\:text-p1\/15:hover{color:rgb(var(--p1)/.15)}.hover\:text-p2:hover{--tw-text-opacity:1;color:rgb(var(--p2)/var(--tw-text-opacity,1))}.hover\:text-p2\/15:hover{color:rgb(var(--p2)/.15)}.hover\:text-p3:hover{--tw-text-opacity:1;color:rgb(var(--p3)/var(--tw-text-opacity,1))}.hover\:text-p3\/15:hover{color:rgb(var(--p3)/.15)}.hover\:text-p4:hover{--tw-text-opacity:1;color:rgb(var(--p4)/var(--tw-text-opacity,1))}.hover\:text-p4\/15:hover{color:rgb(var(--p4)/.15)}.hover\:text-pos:hover{--tw-text-opacity:1;color:rgb(var(--pos)/var(--tw-text-opacity,1))}.hover\:text-pos\/15:hover{color:rgb(var(--pos)/.15)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.hover\:shadow-md:hover,.hover\:shadow-xl:hover{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.hover\:shadow-brand\/10:hover{--tw-shadow-color:rgb(var(--brand)/0.1);--tw-shadow:var(--tw-shadow-colored)}.group:hover .group-hover\:translate-x-1{--tw-translate-x:0.25rem}.group:hover .group-hover\:scale-\[1\.015\],.group:hover .group-hover\:translate-x-1{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-\[1\.015\]{--tw-scale-x:1.015;--tw-scale-y:1.015}@media (min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:pt-14{padding-top:3.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1024px){.lg\:grid-cols-\[1\.6fr_1fr\]{grid-template-columns:1.6fr 1fr}}
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- Fondo con manchas suaves -->
+<div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+  <div class="absolute -top-32 -left-24 h-96 w-96 rounded-full bg-p2/20 blur-3xl"></div>
+  <div class="absolute top-10 right-[-6rem] h-[28rem] w-[28rem] rounded-full bg-p1/20 blur-3xl"></div>
+  <div class="absolute bottom-[-8rem] left-1/3 h-96 w-96 rounded-full bg-p3/10 blur-3xl"></div>
+</div>
+
+<header class="gutter">
+  <div class="mx-auto max-w-5xl pt-10 pb-6 sm:pt-14">
+    <span class="badge bg-brandsoft text-brand">Contaduría Pública · Trabajo final</span>
+    <h1 class="mt-4 text-3xl font-bold leading-tight sm:text-5xl">Ética, responsabilidad del contador y <span class="text-brand">gobierno corporativo</span></h1>
+    <p class="mt-3 max-w-2xl text-muted sm:text-lg">Actividades de las fases 1 a 4 y análisis colaborativo del estudio de caso Odebrecht.</p>
+  </div>
+</header>
+
+<div class="sticky z-30 gutter" style="top:env(safe-area-inset-top, 0px)">
+  <nav aria-label="Secciones" class="mx-auto flex max-w-5xl gap-1 overflow-x-auto rounded-full border border-line bg-surface/80 p-1.5 shadow-lg shadow-ink/5 backdrop-blur-md [scrollbar-width:none]">
+    <a href="#inicio" data-tab="inicio" class="tab">Inicio</a>
+    <a href="#tatiana" data-tab="tatiana" class="tab">Angelica Tatiana Gutiérrez</a>
+    <a href="#caso" data-tab="caso" class="tab">Análisis del Estudio de Caso</a>
+  </nav>
+</div>
+
+<main class="gutter">
+<div class="mx-auto max-w-5xl py-10">
+
+<!-- ================= INICIO ================= -->
+<section id="panel-inicio" class="space-y-6">
+  <div class="grid gap-5 md:grid-cols-2">
+    <a href="#tatiana" class="card group flex flex-col gap-4 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-brand/10">
+      <div class="flex items-center gap-3">
+        <span class="grid h-12 w-12 place-items-center rounded-2xl bg-brand text-lg font-bold text-white font-display">AT</span>
+        <div><p class="text-xs font-bold uppercase tracking-wider text-muted">Actividades</p><h2 class="text-xl font-semibold">Angelica Tatiana Gutiérrez</h2></div>
+      </div>
+      <ul class="grid gap-2 text-sm">
+        <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-p1"></span>Fase 1 · Cuadro comparativo</li>
+        <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-p2"></span>Fase 2 · Mapa mental y cuadro comparativo</li>
+        <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-p3"></span>Fase 3 · Ensayo y cuadro comparativo</li>
+        <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-p4"></span>Fase 4 · Historieta y opinión personal</li>
+      </ul>
+      <span class="mt-auto text-sm font-semibold text-brand">Ver actividades <span class="inline-block transition group-hover:translate-x-1">→</span></span>
+    </a>
+    <a href="#caso" class="card group flex flex-col gap-4 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-brand/10">
+      <div class="flex items-center gap-3">
+        <span class="grid h-12 w-12 place-items-center rounded-2xl bg-p1 text-white"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span>
+        <div><p class="text-xs font-bold uppercase tracking-wider text-muted">Actividades colaborativas</p><h2 class="text-xl font-semibold">Análisis del Estudio de Caso</h2></div>
+      </div>
+      <ul class="grid gap-2 text-sm">
+        <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-p2"></span>Fase 2 · Resumen del caso Odebrecht</li>
+        <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-p3"></span>Fase 3 · Árbol de problema de causas y efectos</li>
+        <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-p3"></span>Fase 3 · Recomendaciones</li>
+        <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-p4"></span>Fase 4 · Elementos positivos y negativos del gobierno corporativo</li>
+      </ul>
+      <span class="mt-auto text-sm font-semibold text-brand">Ver análisis <span class="inline-block transition group-hover:translate-x-1">→</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ================= ESTUDIANTE ================= -->
+<section id="panel-tatiana" class="space-y-6" hidden>
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div>
+      <p class="text-xs font-bold uppercase tracking-wider text-muted">Actividades</p>
+      <h2 class="text-2xl font-bold sm:text-3xl">Angelica Tatiana Gutiérrez</h2>
+    </div>
+    <nav aria-label="Fases" class="flex flex-wrap gap-2">
+      <a href="#t-fase1" class="chipnav">Fase 1</a><a href="#t-fase2" class="chipnav">Fase 2</a><a href="#t-fase3" class="chipnav">Fase 3</a><a href="#t-fase4" class="chipnav">Fase 4</a>
+    </nav>
+  </div>
+
+  <article id="t-fase1" class="card scroll-mt-24 space-y-5">
+    <div><span class="badge bg-p1/15 text-p1">Fase 1</span><h3 class="mt-2 text-xl font-semibold sm:text-2xl">Cuadro comparativo</h3></div>
+    <button class="group shot" data-src="img/f1-cuadro.png" data-cap="Cuadro comparativo · Fase 1"><img src="img/f1-cuadro.png" alt="Cuadro comparativo de la fase 1" loading="lazy"><span class="hint">Ampliar</span></button>
+    <a class="canva" href="https://canva.link/8l67hejmzvva67o" target="_blank" rel="noopener">Abrir en Canva ↗</a>
+  </article>
+
+  <article id="t-fase2" class="card scroll-mt-24 space-y-6">
+    <div><span class="badge bg-p2/15 text-p2">Fase 2</span><h3 class="mt-2 text-xl font-semibold sm:text-2xl">Mapa mental y cuadro comparativo</h3></div>
+    <div class="grid gap-6 lg:grid-cols-[1.6fr_1fr]">
+      <div class="min-w-0 space-y-3">
+        <h4 class="font-semibold">Mapa mental</h4>
+        <button class="group shot" data-src="img/f2-mapa.png" data-cap="Mapa mental · Fase 2"><img src="img/f2-mapa.png" alt="Mapa mental de la fase 2" loading="lazy"><span class="hint">Ampliar</span></button>
+        <a class="canva" href="https://canva.link/l0ofyywxlr34igm" target="_blank" rel="noopener">Abrir en Canva ↗</a>
+      </div>
+      <div class="min-w-0 space-y-3">
+        <h4 class="font-semibold">Ley 43 de 1990 y Código de Ética de la IFAC</h4>
+        <button class="group shot max-w-sm" data-src="img/f2-cuadro.png" data-cap="Ley 43 de 1990 y Código de Ética de la IFAC · Fase 2"><img src="img/f2-cuadro.png" alt="Cuadro comparativo entre la Ley 43 de 1990 y el Código de Ética de la IFAC" loading="lazy"><span class="hint">Ampliar</span></button>
+        <a class="canva" href="https://canva.link/dn3tt47gjdbfwfc" target="_blank" rel="noopener">Abrir en Canva ↗</a>
+      </div>
+    </div>
+  </article>
+
+  <article id="t-fase3" class="card scroll-mt-24 space-y-6">
+    <div><span class="badge bg-p3/15 text-p3">Fase 3</span><h3 class="mt-2 text-xl font-semibold sm:text-2xl">Ensayo y cuadro comparativo</h3></div>
+    <div class="rounded-2xl bg-bg p-5 sm:p-7">
+      <h4 class="mb-4 text-lg font-semibold">Ensayo: el rol del contador público en el ámbito empresarial, financiero y de consultoría</h4>
+      <div class="prose-t">
+        <h5>Introducción</h5>
+        <p>El rol del contador público en el ámbito empresarial, financiero y de consultoría es de vital importancia para el buen funcionamiento y la toma de decisiones efectivas en las organizaciones. En este ensayo, se analizará la relevancia de este profesional en cada uno de estos ámbitos, destacando su contribución a la gestión financiera, la auditoría, la planificación fiscal y la consultoría estratégica.</p>
+        <h5>1. El contador público en el ámbito empresarial</h5>
+        <p>En el entorno empresarial, el contador público cumple un papel fundamental en la gestión y control de los recursos financieros. Se encarga de la elaboración y análisis de estados financieros, lo que permite evaluar la rentabilidad, liquidez y solvencia de la empresa. Además, su función en la planeación fiscal y la optimización de costos contribuye a la eficiencia operativa de la organización.</p>
+        <h5>2. El contador público en el ámbito financiero</h5>
+        <p>Desde la perspectiva financiera, el contador público juega un rol crucial en la administración de inversiones, la evaluación de riesgos y la toma de decisiones estratégicas. Su capacidad para interpretar indicadores financieros y proyectar escenarios económicos permite que las empresas adopten estrategias de crecimiento sostenible. Además, la transparencia en la información financiera es clave para atraer inversores y cumplir con regulaciones del mercado.</p>
+        <h5>3. El contador público en la consultoría</h5>
+        <p>En el campo de la consultoría, el contador público actúa como asesor en la toma de decisiones empresariales. Su conocimiento en normativas contables, fiscales y financieras le permite orientar a las empresas hacia el cumplimiento legal y la optimización de sus recursos. Asimismo, en un contexto de globalización y digitalización, su rol como consultor se ha expandido hacia la implementación de tecnologías financieras y sistemas de gestión contable.</p>
+        <h5>Conclusión</h5>
+        <p>El contador público es una pieza clave en la estructura empresarial y financiera, ya que su trabajo no solo garantiza el cumplimiento normativo, sino que también aporta valor estratégico a las organizaciones. Su labor en el análisis de información contable y financiera permite una mejor toma de decisiones, promoviendo la sostenibilidad y el crecimiento económico. En el ámbito de la consultoría, su asesoramiento resulta fundamental para la adaptación a las nuevas tendencias del mercado y la optimización de procesos financieros.</p>
+      </div>
+    </div>
+    <div class="space-y-3">
+      <h4 class="font-semibold">Cuadro comparativo: NIA 230, NIA 240 y NIA 260</h4>
+      <p class="text-sm text-muted">Normas Internacionales de Auditoría: características, diferencias, finalidad y ejemplo.</p>
+      <button class="group shot" data-src="img/f3-cuadro-nia.png" data-cap="NIA 230, 240 y 260 · Fase 3"><img src="img/f3-cuadro-nia.png" alt="Cuadro comparativo de las NIA 230, 240 y 260" loading="lazy"><span class="hint">Ampliar</span></button>
+      <a class="canva" href="https://canva.link/smouhxoxc01sjjo" target="_blank" rel="noopener">Abrir en Canva ↗</a>
+    </div>
+  </article>
+
+  <article id="t-fase4" class="card scroll-mt-24 space-y-6">
+    <div><span class="badge bg-p4/15 text-p4">Fase 4</span><h3 class="mt-2 text-xl font-semibold sm:text-2xl">Historieta y opinión personal</h3></div>
+    <div class="space-y-3">
+      <h4 class="font-semibold">Historieta: el papel del contador público en el desarrollo sostenible organizacional</h4>
+      <button class="group shot" data-src="img/f4-historieta.png" data-cap="Historieta · Fase 4"><img src="img/f4-historieta.png" alt="Historieta sobre el papel del contador público en el desarrollo sostenible organizacional" loading="lazy"><span class="hint">Ampliar</span></button>
+      <a class="canva" href="https://canva.link/ehz5uvk9zew36c3" target="_blank" rel="noopener">Abrir en Canva ↗</a>
+    </div>
+    <figure class="relative rounded-2xl bg-p4/10 p-6 sm:p-8">
+      <span aria-hidden="true" class="absolute -top-3 left-6 font-display text-6xl leading-none text-p4">“</span>
+      <h4 class="mb-3 font-semibold">Opinión personal: importancia de un buen gobierno corporativo, con base en el caso Odebrecht</h4>
+      <blockquote class="max-w-[68ch] text-[1.05rem]">Un buen gobierno corporativo garantiza que la rendición de cuentas y la ética empresarial sean el puente indispensable entre la rentabilidad económica y la legitimidad social; sin esto, las empresas se vuelven vulnerables hasta el punto de colapsar. La tragedia corporativa de Odebrecht evidencia las consecuencias devastadoras de operar bajo una estructura de poder opaca, donde los controles internos eran inexistentes o vulnerables y los incentivos perversos premiaban la maximización de beneficios a corto plazo a cualquier costo ético. Sin un gobierno corporativo sólido, independiente y transparente, los sobornos y la manipulación contable crecieron porque no existían órganos de fiscalización verdaderamente autónomos que protegieran el interés de los accionistas minoritarios, de los mercados y de la sociedad.</blockquote>
+    </figure>
+    <div class="rounded-2xl bg-bg p-5 sm:p-7">
+      <h4 class="mb-4 text-lg font-semibold">Importancia de la ética en la responsabilidad del contador público</h4>
+      <div class="prose-t">
+        <p>Solemos pensar que nuestro trabajo se resume en cuadrar balances, liquidar impuestos o llevar registros en un sistema. Sin embargo, al asumir la profesión, nuestra responsabilidad va mucho más allá de los números: implica responder ante la sociedad, las empresas y el Estado por la información que respaldamos. En ese camino, la ética es lo que le da verdadero sentido a nuestra responsabilidad profesional.</p>
+        <p>Cuando un contador público firma un estado financiero o una certificación, está dando fe pública. Eso significa que otras personas toman decisiones de inversión, crédito o impuestos confiando en que esa información refleja la realidad económica de la empresa. Si no actuamos con ética, esa confianza se rompe y el daño puede alcanzar tanto a terceros como a nosotros mismos. La Ley 43 de 1990 nos recuerda precisamente que la ética no es un adorno del discurso, sino una exigencia directa de nuestra función social.</p>
+        <p>En el día a día, la ética define cómo respondemos frente a situaciones difíciles. Por ejemplo, mantener la integridad y la independencia nos ayuda a no ceder ante presiones de un cliente o administrador que quiera maquillar cifras o forzar una interpretación tributaria para pagar menos de lo que corresponde. También implica ser honestos sobre nuestras capacidades, actualizar la norma constantemente y guardar reserva sobre la información sensible de las empresas que asesoramos.</p>
+        <p>No actuar de forma ética no solo afecta el interés público, sino que acarrea consecuencias reales, como procesos disciplinarios ante la Junta Central de Contadores o responsabilidades legales según el caso. Por eso, entender la ética desde ahora en la formación es clave: es la base que nos permite ejercer con criterio propio, hacer bien el trabajo técnico y responder con seriedad por cada firma que ponemos.</p>
+      </div>
+    </div>
+  </article>
+</section>
+
+
+<!-- ================= ESTUDIO DE CASO ================= -->
+<section id="panel-caso" class="space-y-6" hidden>
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div>
+      <p class="text-xs font-bold uppercase tracking-wider text-muted">Actividades colaborativas</p>
+      <h2 class="text-2xl font-bold sm:text-3xl">Análisis del Estudio de Caso: Odebrecht</h2>
+    </div>
+    <nav aria-label="Actividades" class="flex flex-wrap gap-2">
+      <a href="#c-resumen" class="chipnav">Resumen</a><a href="#c-arbol" class="chipnav">Árbol de problema</a><a href="#c-recs" class="chipnav">Recomendaciones</a><a href="#c-gobierno" class="chipnav">Gobierno corporativo</a>
+    </nav>
+  </div>
+
+  <article id="c-resumen" class="card scroll-mt-24 space-y-7">
+    <div><span class="badge bg-p2/15 text-p2">Fase 2</span><h3 class="mt-2 text-xl font-semibold sm:text-2xl">Resumen del caso Odebrecht</h3></div>
+    <div class="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div class="rounded-2xl bg-bg p-4"><p class="font-display text-2xl font-bold text-brand">1944</p><p class="text-xs text-muted">Año de fundación</p></div>
+      <div class="rounded-2xl bg-bg p-4"><p class="font-display text-2xl font-bold text-brand">+12</p><p class="text-xs text-muted">Países con sobornos</p></div>
+      <div class="rounded-2xl bg-bg p-4"><p class="font-display text-2xl font-bold text-brand">+20 años</p><p class="text-xs text-muted">Duración del esquema</p></div>
+      <div class="rounded-2xl bg-bg p-4"><p class="font-display text-2xl font-bold text-brand">Brasil</p><p class="text-xs text-muted">Construcción e ingeniería</p></div>
+    </div>
+    <p class="prose-t">El caso Odebrecht ha sido uno de los más impactantes de la historia económica de América Latina debido a su esquema de corrupción corporativa y gubernamental. Esta multinacional brasileña de construcción e ingeniería, fundada en 1944, destinó durante más de dos décadas cientos de millones de dólares al pago de sobornos a altos funcionarios públicos en más de 12 países (Brasil, Colombia, Perú, Ecuador, Venezuela, Panamá y República Dominicana, entre otros). Su objetivo era asegurar la adjudicación preferencial de contratos de infraestructura de gran escala, renegociar adiciones desproporcionadas a los contratos y garantizar condiciones licitatorias a la medida de sus intereses comerciales.</p>
+
+    <div class="space-y-4">
+      <h4 class="text-lg font-semibold">Impacto en el desarrollo económico y social del país</h4>
+      <div class="grid gap-4 md:grid-cols-2">
+        <div class="min-w-0 rounded-2xl border border-line p-5">
+          <p class="badge mb-4 bg-p1/15 text-p1">Económico y de infraestructura</p>
+          <dl class="term">
+            <dt>Parálisis de megaproyectos</dt><dd>La cancelación y suspensión de contratos estratégicos (como la Ruta del Sol Sector 2 y el proyecto de navegabilidad del Río Magdalena) paralizó obras vitales para la competitividad del país, ralentizando la conectividad logística y el comercio nacional.</dd>
+            <dt>Pérdida de recursos públicos</dt><dd>El sobrecosto en los contratos y la desviación de fondos estatales limitaron los recursos que debieron destinarse a la inversión social (salud, educación, vivienda e infraestructura básica).</dd>
+            <dt>Efecto en el sector financiero y de contratación</dt><dd>Generó pérdidas millonarias para los bancos locales que financiaron los proyectos y restringió el crédito para el sector de la construcción, incrementando la desconfianza del inversionista extranjero.</dd>
+          </dl>
+        </div>
+        <div class="min-w-0 rounded-2xl border border-line p-5">
+          <p class="badge mb-4 bg-p4/15 text-p4">Social e institucional</p>
+          <dl class="term">
+            <dt>Crisis de legitimidad y confianza pública</dt><dd>Se profundizó el desencanto ciudadano frente a las instituciones públicas, los partidos políticos y los órganos de control fiscal debido a la cooptación del Estado por intereses privados.</dd>
+            <dt>Pérdida de empleo y afectación comunitaria</dt><dd>La detención de las obras provocó el despido masivo de trabajadores en las regiones donde operaban los proyectos y el impago a pequeños y medianos proveedores locales.</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+    <div class="space-y-4">
+      <h4 class="text-lg font-semibold">Principios éticos vulnerados por la empresa</h4>
+      <p class="max-w-[68ch] text-sm text-muted">Odebrecht violó de manera sistemática los principios éticos corporativos y los códigos de ética contable y profesional (como la Ley 43 de 1990 en Colombia y el Código de la IFAC/IESBA).</p>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div class="rounded-2xl bg-bg p-5"><p class="font-semibold">Integridad</p><p class="mt-1 text-sm text-ink/85">La empresa actuó con falsedad, engaño y deshonestidad deliberada al crear departamentos paralelos (Departamento de Operaciones Estructuradas) para gestionar sobornos y presentar balances contables adulterados.</p></div>
+        <div class="rounded-2xl bg-bg p-5"><p class="font-semibold">Legalidad y observancia normativa</p><p class="mt-1 text-sm text-ink/85">Transgredió leyes nacionales e internacionales contra el cohecho, el lavado de activos, la evasión fiscal y la competencia desleal, omitiendo deliberadamente el cumplimiento de los marcos legales de contratación.</p></div>
+        <div class="rounded-2xl bg-bg p-5"><p class="font-semibold">Responsabilidad social y transparencia</p><p class="mt-1 text-sm text-ink/85">Antepuso el lucro económico y el monopolio de mercado sobre el bienestar general, ocultando información a los accionistas, inversionistas, entidades de control y a la ciudadanía.</p></div>
+        <div class="rounded-2xl bg-bg p-5"><p class="font-semibold">Competencia leal y conducta ética</p><p class="mt-1 text-sm text-ink/85">Pervirtió los procesos licitatorios al pagar comisiones ilícitas, impidiendo que otras empresas competidoras participaran bajo condiciones de igualdad, mérito y transparencia.</p></div>
+      </div>
+    </div>
+
+    <div class="space-y-4">
+      <h4 class="text-lg font-semibold">Responsabilidad del contador público y auditor en su función en la empresa</h4>
+      <dl class="term max-w-[68ch]">
+        <dt>Independencia y escepticismo profesional</dt><dd>El auditor debió mantener una actitud vigilante y objetiva para cuestionar transacciones atípicas, pagos por asesorías no justificadas, giros a paraísos fiscales y contratos inflados.</dd>
+        <dt>Fidelidad y transparencia de los registros contables</dt><dd>El contador público responsable tenía la obligación ética y legal de negar la firma de estados financieros que ocultaran pasivos, mantuvieran contabilidades paralelas ("Caja 2") o registraran sobornos bajo el concepto de "honorarios de consultoría".</dd>
+        <dt>Deber obligatorio de denuncia</dt><dd>En Colombia (Ley 43 de 1990, Código de Comercio y Ley 1778 de 2016, Ley Anticorrupción), el Revisor Fiscal y el Auditor están legalmente obligados a denunciar ante las autoridades competentes (Fiscalía, Junta Central de Contadores, Superintendencias) cualquier acto de corrupción, lavado de activos o delito contra el patrimonio público identificado en el ejercicio de sus funciones, prevaleciendo el interés público sobre el secreto profesional o la subordinación laboral.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article id="c-arbol" class="card scroll-mt-24 space-y-5">
+    <div><span class="badge bg-p3/15 text-p3">Fase 3</span><h3 class="mt-2 text-xl font-semibold sm:text-2xl">Árbol de problema de causas y efectos</h3>
+      <p class="mt-1 text-sm text-muted">Lo sucedido en el caso Odebrecht, enfocado en los elementos contables y financieros.</p></div>
+    <button class="group shot" data-src="img/caso-arbol.png" data-cap="Árbol de problema · Fase 3"><img src="img/caso-arbol.png" alt="Árbol de problema de causas y efectos del caso Odebrecht" loading="lazy"><span class="hint">Ampliar</span></button>
+  </article>
+
+  <article id="c-recs" class="card scroll-mt-24 space-y-6">
+    <div><span class="badge bg-p3/15 text-p3">Fase 3</span><h3 class="mt-2 text-xl font-semibold sm:text-2xl">Recomendaciones para evitar casos de fraude o corrupción</h3></div>
+    <div id="recs" class="space-y-6"></div>
+  </article>
+
+  <article id="c-gobierno" class="card scroll-mt-24 space-y-6">
+    <div><span class="badge bg-p4/15 text-p4">Fase 4</span><h3 class="mt-2 text-xl font-semibold sm:text-2xl">Elementos positivos y negativos de las prácticas del gobierno corporativo en la sostenibilidad empresarial</h3></div>
+    <div class="grid gap-5 md:grid-cols-2">
+      <div class="min-w-0 rounded-2xl bg-pos/10 p-5">
+        <p class="mb-4 font-display text-lg font-semibold text-pos">Elementos positivos</p>
+        <ul id="pos" class="space-y-3"></ul>
+      </div>
+      <div class="min-w-0 rounded-2xl bg-neg/10 p-5">
+        <p class="mb-4 font-display text-lg font-semibold text-neg">Elementos negativos</p>
+        <ul id="neg" class="space-y-3"></ul>
+      </div>
+    </div>
+  </article>
+</section>
+
+</div>
+</main>
+
+<footer class="gutter border-t border-line">
+  <div class="mx-auto max-w-5xl py-6 text-sm text-muted">Angelica Tatiana Gutiérrez · Contaduría Pública</div>
+</footer>
+
+<!-- Visor de imágenes -->
+<div id="lb" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-black/85 p-4 backdrop-blur-sm" hidden>
+  <button id="lb-close" class="absolute rounded-full bg-white/15 px-4 py-2 text-sm font-semibold text-white hover:bg-white/25" style="top:calc(1rem + env(safe-area-inset-top, 0px));right:calc(1rem + env(safe-area-inset-right, 0px))">Cerrar ✕</button>
+  <img id="lb-img" alt="" class="max-h-[85vh] max-w-full rounded-xl bg-white object-contain shadow-2xl">
+  <p id="lb-cap" class="text-sm text-white/80"></p>
+</div>
+
+<script>
+(function(){
+  /* Recomendaciones */
+  var recs=[
+    ['Revisor Fiscal','p1',[
+      ['Implementar controles internos efectivos','Es responsabilidad del revisor fiscal asegurarse de que los controles internos sean robustos y que se apliquen correctamente para prevenir irregularidades y posibles fraudes. Estos controles deben ser revisados regularmente y actualizados conforme a los riesgos identificados.'],
+      ['Revisión continua de estados financieros','Realizar una auditoría constante de los estados financieros y asegurarse de que todos los movimientos económicos estén soportados por la documentación adecuada, minimizando la posibilidad de ocultar fraudes o corrupción.'],
+      ['Independencia y objetividad','Mantener la independencia del revisor fiscal frente a la administración y cualquier parte interesada. Debe evitar cualquier conflicto de interés que pudiera comprometer su juicio profesional.'],
+      ['Revisar transacciones inusuales','Asegurar que se investiguen a fondo todas las transacciones atípicas o inusuales, especialmente aquellas que no cuenten con suficiente documentación o justificación clara.'],
+      ['Comunicación con la junta directiva y los accionistas','Mantener una comunicación clara y directa con la junta directiva y los accionistas para informar sobre cualquier irregularidad detectada y proporcionar sugerencias para mitigar riesgos.']]],
+    ['Asesor Financiero','p2',[
+      ['Establecer políticas éticas claras','Crear un código de conducta financiera sólido que sea ampliamente comunicado en la organización, promoviendo una cultura de ética y transparencia financiera. El asesor financiero debe asegurarse de que estas políticas estén alineadas con las mejores prácticas y regulaciones del sector.'],
+      ['Educación y capacitación del personal','Promover la formación continua en temas de ética financiera, prevención del fraude y gestión de riesgos. Asegurarse de que todos los empleados comprendan las consecuencias de las prácticas corruptas y fraudulentas.'],
+      ['Gestión adecuada de los riesgos financieros','Desarrollar un plan integral de gestión de riesgos que contemple la identificación y mitigación de riesgos financieros, incluyendo aquellos relacionados con posibles fraudes o corrupción.']]],
+    ['Auditor','p4',[
+      ['Realización de auditorías sorpresa','Efectuar auditorías inesperadas en las áreas más vulnerables al fraude o la corrupción. Estas auditorías deben incluir la revisión de procesos críticos y análisis de vulnerabilidades dentro de la organización.'],
+      ['Evaluación de fraudes anteriores y análisis de riesgos','El auditor debe analizar eventos previos de fraude o corrupción y realizar evaluaciones periódicas de riesgos para determinar en qué áreas la empresa podría ser vulnerable.'],
+      ['Rotación periódica de auditores','Establecer la rotación regular de los auditores dentro de la organización para asegurar una perspectiva fresca e imparcial sobre los controles internos y la integridad de los estados financieros.'],
+      ['Uso de herramientas tecnológicas avanzadas','Implementar herramientas de auditoría automatizadas y análisis de datos que permitan detectar patrones anormales en las operaciones y posibles fraudes.'],
+      ['Revisión y seguimiento de políticas de cumplimiento','El auditor debe asegurar que la empresa esté cumpliendo con las normativas legales y regulatorias aplicables, recomendando acciones correctivas si se detectan incumplimientos.']]]
+  ];
+  var n=0,h='';
+  recs.forEach(function(g){
+    h+='<div><p class="badge mb-3 bg-'+g[1]+'/15 text-'+g[1]+'">Desde la perspectiva del '+g[0]+'</p><div class="grid gap-3 sm:grid-cols-2">';
+    g[2].forEach(function(r){ n++;
+      h+='<div class="flex gap-3 rounded-2xl border border-line p-4 transition hover:border-'+g[1]+'"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-'+g[1]+' text-sm font-bold text-white tabular-nums">'+n+'</span><div class="min-w-0"><p class="font-semibold leading-snug">'+r[0]+'</p><p class="mt-1 text-sm text-ink/80">'+r[1]+'</p></div></div>';
+    });
+    h+='</div></div>';
+  });
+  var R=document.getElementById('recs'); if(!R.children.length) R.innerHTML=h;
+
+  /* Positivos y negativos */
+  var pos=[['Transparencia en la información','Permite que la información financiera y administrativa sea clara, confiable y esté disponible para los diferentes grupos de interés, fortaleciendo la confianza en la organización.'],
+    ['Responsabilidad y ética empresarial','Promueve que los directivos y empleados actúen con honestidad, respetando las normas y evitando prácticas como el fraude y la corrupción.'],
+    ['Control y prevención de riesgos','Establece mecanismos de vigilancia y auditoría que ayudan a identificar irregularidades y prevenir situaciones que puedan afectar la estabilidad de la empresa.'],
+    ['Responsabilidad social y ambiental','Impulsa decisiones orientadas al cuidado del medio ambiente, el trato adecuado de los trabajadores y la comunidad.'],
+    ['Mejor toma de decisiones','Permite una administración organizada y responsable, fortaleciendo el crecimiento económico y la sostenibilidad a largo plazo.']];
+  var neg=[['Falta de transparencia','Cuando la información no es clara o se ocultan datos importantes, se pierde la confianza de los inversionistas, trabajadores y demás grupos de interés.'],
+    ['Corrupción y conflictos de intereses','Algunos directivos pueden utilizar sus cargos para obtener beneficios personales, afectando los recursos y la reputación de la empresa.'],
+    ['Deficientes mecanismos de control','La ausencia de auditorías y controles internos facilita la aparición de fraudes, malos manejos financieros e incumplimiento de las normas.'],
+    ['Priorizar las ganancias económicas','Algunas organizaciones se enfocan únicamente en obtener beneficios financieros, dejando de lado la responsabilidad social y el cuidado ambiental.'],
+    ['Falta de compromiso de la alta gerencia','Cuando los directivos no promueven una cultura ética y responsable, se debilita el gobierno corporativo y se afecta la sostenibilidad empresarial.']];
+  var ok='<path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>', no='<path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18"/>';
+  function list(id,arr,c,icon){
+    var L=document.getElementById(id); if(L.children.length) return; L.innerHTML=arr.map(function(e){
+      return '<li class="flex gap-3 rounded-xl bg-surface p-4"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-'+c+' text-white"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">'+icon+'</svg></span><div class="min-w-0"><p class="font-semibold">'+e[0]+'</p><p class="mt-0.5 text-sm text-ink/80">'+e[1]+'</p></div></li>';
+    }).join('');
+  }
+  list('pos',pos,'pos',ok); list('neg',neg,'neg',no);
+
+  /* Pestañas */
+  function tabsList(){ return Array.prototype.map.call(document.querySelectorAll('[data-tab]'),function(a){return a.dataset.tab;}); }
+  function tabFor(id,tabs){ if(tabs.indexOf(id)>=0) return id; var el=id&&document.getElementById(id); var p=el&&el.closest('section[id^="panel-"]'); return p?p.id.slice(6):'inicio'; }
+  function show(){
+    var tabs=tabsList(), id=(location.hash||'#inicio').slice(1), t=tabFor(id,tabs);
+    tabs.forEach(function(name){
+      document.getElementById('panel-'+name).hidden=(name!==t);
+      var a=document.querySelector('[data-tab="'+name+'"]');
+      if(name===t) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    });
+    if(tabs.indexOf(id)>=0) window.scrollTo(0,0);
+    else { var el=document.getElementById(id); if(el) el.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange',show); window.__showTab=show; show();
+
+  /* Visor */
+  var lb=document.getElementById('lb'), li=document.getElementById('lb-img'), lc=document.getElementById('lb-cap');
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.shot'); if(!b||document.body.classList.contains('editing')) return;
+    li.src=b.dataset.src; li.alt=b.dataset.cap||''; lc.textContent=b.dataset.cap||''; lb.hidden=false; document.getElementById('lb-close').focus();
+  });
+  function close(){ lb.hidden=true; li.src=''; }
+  lb.addEventListener('click',function(e){ if(e.target!==li) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !lb.hidden) close(); });
+})();
+</script>
+</body>
+</html>
